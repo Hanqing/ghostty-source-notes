@@ -1,0 +1,19 @@
+{
+  "title": "Ghostty 源码拆解",
+  "pages": [
+    "index",
+    "00-reading-guide",
+    "01-architecture",
+    "02-startup-and-runtime",
+    "03-config-and-input",
+    "04-pty-and-termio",
+    "05-vt-parser-and-terminal",
+    "06-screen-and-scrollback",
+    "07-font-and-renderer",
+    "08-platform-hosts",
+    "09-libghostty-and-c-api",
+    "10-build-test-and-release",
+    "11-source-map",
+    "12-glossary"
+  ]
+}
