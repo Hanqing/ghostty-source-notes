@@ -2,7 +2,7 @@
 
 一套参考 `refs/dg-ai-notes` 写法的 Ghostty 中文源码阅读笔记：每章同时回答“是什么、怎么做、为什么这样做”，沿着一次终端输出的真实链路，把 Zig 核心、macOS Swift 宿主、GTK 运行时、GPU 渲染和 `libghostty` 接口串起来。
 
-在线阅读：<https://hanqing.github.io/ghostty-source-notes/>
+在线阅读：<https://axecode.github.io/ghostty-source-notes/>
 
 ## 内容范围
 
